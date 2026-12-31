@@ -24,7 +24,7 @@ Final-year computer science student (blockchain) at VIT Vellore. I build backend
 
 **SmartED Innovations**, full stack intern (backend and infrastructure), remote, January to April 2025. JWT login with refresh-token rotation and a Redis blocklist, which saves one database query per request. Role-based access control.
 
-This work was done inside the companies. The repositories here are separate projects.
+Space Cargo Runner and Provenance Protocol began during the internship at EtherAuthority. The rest of this work was done inside the companies, so its code is not here.
 
 ## Also
 
