@@ -1,3 +1,5 @@
+<img src="assets/banner.jpg" width="1280" alt="A wet road at night, with a row of lit arrow signs along the bend">
+
 # Krrish Ranjan
 
 Final-year computer science student (blockchain) at VIT Vellore. I build backends, games and security tools. You can watch and try them on **[krrish41.github.io](https://krrish41.github.io/)**.
@@ -12,41 +14,57 @@ Final-year computer science student (blockchain) at VIT Vellore. I build backend
       Arcade&nbsp;game&nbsp;whose&nbsp;server replays every run
     </td>
     <td width="33%" valign="top">
-      <a href="https://krrish41.github.io/Hotel-La-Villa/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hotel-la-villa.jpg"><img src="assets/hotel-la-villa.webp" width="480" alt="Night falls on a villa, then the view goes through its door into the courtyard"></picture></a>
-      <b><a href="https://github.com/Krrish41/Hotel-La-Villa">Hotel La Villa</a></b><br>
-      Booking&nbsp;demo&nbsp;for&nbsp;a&nbsp;made-up hotel
+      <a href="https://provenance-protocol.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/provenance-protocol.jpg"><img src="assets/provenance-protocol.webp" width="480" alt="A picture is minted, and the hash of the transaction becomes the metal edge of its seal"></picture></a>
+      <b><a href="https://github.com/Krrish41/provenance-protocol">Provenance Protocol</a></b><br>
+      NFT&nbsp;marketplace&nbsp;on&nbsp;SCAI Mainnet, one contract
     </td>
     <td width="33%" valign="top">
-      <a href="https://email-subject-check.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/email-subject-check.jpg"><img src="assets/email-subject-check.webp" width="480" alt="The words FREE gift!!! get so heavy that the wire they stand on snaps"></picture></a>
-      <b><a href="https://github.com/Krrish41/email-subject-generator-with-spam-analysis">Email subject check</a></b><br>
-      Shows&nbsp;which&nbsp;words&nbsp;look&nbsp;like spam
+      <a href="https://krrish41.github.io/chameleonshell/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/chameleonshell.jpg"><img src="assets/chameleonshell.webp" width="480" alt="A chameleon made of code turns red when somebody tries to read the password file"></picture></a>
+      <b><a href="https://github.com/Krrish41/chameleonshell">ChameleonShell</a></b><br>
+      SSH&nbsp;honeypot,&nbsp;capstone&nbsp;project by three students
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://krrish41.github.io/CampusConnect/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/campus-connect.jpg"><img src="assets/campus-connect.webp" width="480" alt="The mouse tears the stub off an event ticket"></picture></a>
-      <b><a href="https://github.com/Krrish41/CampusConnect">CampusConnect</a></b><br>
-      Prototype for campus events, with made-up data
+      <a href="https://krrish41.github.io/intellishield/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/intellishield.jpg"><img src="assets/intellishield.webp" width="480" alt="Red streams of requests burst on a glass shield in front of a server"></picture></a>
+      <b><a href="https://github.com/Krrish41/intellishield">IntelliShield</a></b><br>
+      Slows down bots. Team project, simulated page
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/PDF_Processing_Solution/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/pdf-outline.jpg"><img src="assets/pdf-outline.webp" width="480" alt="Light runs down a page, and its headings fly out into a list"></picture></a>
+      <b><a href="https://github.com/Krrish41/PDF_Processing_Solution">PDF outline</a></b><br>
+      Finds headings in a PDF, works offline
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://email-subject-check.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/email-subject-check.jpg"><img src="assets/email-subject-check.webp" width="480" alt="The words FREE gift!!! get so heavy that the wire they stand on snaps"></picture></a>
+      <b><a href="https://github.com/Krrish41/email-subject-generator-with-spam-analysis">Email subject check</a></b><br>
+      Shows which words look like spam
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/Hotel-La-Villa/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hotel-la-villa.jpg"><img src="assets/hotel-la-villa.webp" width="480" alt="Night falls on a villa, then the view goes through its door into the courtyard"></picture></a>
+      <b><a href="https://github.com/Krrish41/Hotel-La-Villa">Hotel La Villa</a></b><br>
+      Booking demo for a made-up hotel
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/flour-export-website/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quernfield.jpg"><img src="assets/quernfield.webp" width="480" alt="Flour is wiped away, a wheat field shows, and grain falls into a millstone"></picture></a>
+      <b><a href="https://github.com/Krrish41/flour-export-website">Quernfield</a></b><br>
+      Design study for an invented flour brand
     </td>
     <td width="33%" valign="top">
       <a href="https://krrish41.github.io/bds-vault/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/bds-vault.jpg"><img src="assets/bds-vault.webp" width="480" alt="Hidden labels of a diagram about gingivitis are uncovered one by one"></picture></a>
       <b><a href="https://github.com/Krrish41/bds-vault">BDS Clinical Vault</a></b><br>
       Free exam notes for dental students
     </td>
-    <td width="33%" valign="top">
-      <a href="https://krrish41.github.io/two-do/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/two-do.jpg"><img src="assets/two-do.webp" width="480" alt="Three tasks of the day are ticked off, shown with sample data"></picture></a>
-      <b><a href="https://github.com/Krrish41/two-do">Two-Do</a></b><br>
-      Tasks for two, sign-in only for them
-    </td>
   </tr>
 </table>
 
 | More projects | What it is | Built with |
 | :--- | :--- | :--- |
-| **[Provenance Protocol](https://github.com/Krrish41/provenance-protocol)** ([open](https://provenance-protocol.vercel.app)) | NFT marketplace on SCAI Mainnet with one contract for minting, listing and selling | Solidity, Hardhat, React, wagmi, viem, IPFS |
-| **[ChameleonShell](https://github.com/Krrish41/chameleonshell)** ([try it](https://krrish41.github.io/chameleonshell/lab/)) | SSH honeypot that looks like a Linux server on AWS, for watching attackers. Capstone project by three students. The engine also runs in the browser | Python, AsyncSSH, FastAPI, Pyodide |
-| **[IntelliShield](https://github.com/Krrish41/intellishield)** ([watch](https://krrish41.github.io/intellishield/)) | Reverse proxy that slows down clients that behave like bots and blocks floods. University project, not built alone. The public page is a simulation | Rust, Python, Docker |
-| **[PDF outline](https://github.com/Krrish41/PDF_Processing_Solution)** ([open a PDF](https://krrish41.github.io/PDF_Processing_Solution/)) and **[section ranking](https://github.com/Krrish41/adobe_1b)** ([ask a question](https://krrish41.github.io/adobe_1b/)) | Finds the headings of a PDF, and the sections that help with a task. Both work without a network. They began as my entries for the Adobe India Hackathon 2025 and were written anew in December 2026 | Python, pypdfium2, ONNX Runtime, Docker |
+| **[CampusConnect](https://github.com/Krrish41/CampusConnect)** ([open](https://krrish41.github.io/CampusConnect/)) | Prototype for campus events: book a seat, get a ticket with a QR code, tear off its stub at the door. It has no server, and its events are made up | React, Vite |
+| **[Two-Do](https://github.com/Krrish41/two-do)** ([open](https://krrish41.github.io/two-do/)) | Tasks and notes for two people, also without a connection. Only its two users can sign in | React, TypeScript, Supabase |
+| **[Section ranking](https://github.com/Krrish41/adobe_1b)** ([ask a question](https://krrish41.github.io/adobe_1b/)) | Finds the sections of several PDFs that help with a task, without a network. Like PDF outline, it began as my entry for the Adobe India Hackathon 2025 and was written anew in December 2026 | Python, ONNX Runtime, Docker |
 
 ## Internships
 
