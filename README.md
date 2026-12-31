@@ -4,17 +4,49 @@ Final-year computer science student (blockchain) at VIT Vellore. I build backend
 
 ## Projects
 
-| Project | What it is | Built with |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/space-cargo-runner/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/space-cargo-runner.jpg"><img src="assets/space-cargo-runner.webp" width="480" alt="A cargo ship leaves its hangar and flies past a blue planet, collecting cargo"></picture></a>
+      <b><a href="https://github.com/Krrish41/space-cargo-runner">Space Cargo Runner</a></b><br>
+      Arcade&nbsp;game&nbsp;whose&nbsp;server replays every run
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/Hotel-La-Villa/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hotel-la-villa.jpg"><img src="assets/hotel-la-villa.webp" width="480" alt="Night falls on a villa, then the view goes through its door into the courtyard"></picture></a>
+      <b><a href="https://github.com/Krrish41/Hotel-La-Villa">Hotel La Villa</a></b><br>
+      Booking&nbsp;demo&nbsp;for&nbsp;a&nbsp;made-up hotel
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://email-subject-check.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/email-subject-check.jpg"><img src="assets/email-subject-check.webp" width="480" alt="The words FREE gift!!! get so heavy that the wire they stand on snaps"></picture></a>
+      <b><a href="https://github.com/Krrish41/email-subject-generator-with-spam-analysis">Email subject check</a></b><br>
+      Shows&nbsp;which&nbsp;words&nbsp;look&nbsp;like spam
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/CampusConnect/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/campus-connect.jpg"><img src="assets/campus-connect.webp" width="480" alt="The mouse tears the stub off an event ticket"></picture></a>
+      <b><a href="https://github.com/Krrish41/CampusConnect">CampusConnect</a></b><br>
+      Prototype for campus events, with made-up data
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/bds-vault/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/bds-vault.jpg"><img src="assets/bds-vault.webp" width="480" alt="Hidden labels of a diagram about gingivitis are uncovered one by one"></picture></a>
+      <b><a href="https://github.com/Krrish41/bds-vault">BDS Clinical Vault</a></b><br>
+      Free exam notes for dental students
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/two-do/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/two-do.jpg"><img src="assets/two-do.webp" width="480" alt="Three tasks of the day are ticked off, shown with sample data"></picture></a>
+      <b><a href="https://github.com/Krrish41/two-do">Two-Do</a></b><br>
+      Tasks for two, sign-in only for them
+    </td>
+  </tr>
+</table>
+
+| More projects | What it is | Built with |
 | :--- | :--- | :--- |
-| **[Space Cargo Runner](https://github.com/Krrish41/space-cargo-runner)** ([play](https://krrish41.github.io/space-cargo-runner/)) | Arcade game in the browser. The server plays every run again from the recorded steering, so made-up scores don't count | TypeScript, React, Phaser, Express, Socket.IO, PostgreSQL |
 | **[Provenance Protocol](https://github.com/Krrish41/provenance-protocol)** ([open](https://provenance-protocol.vercel.app)) | NFT marketplace on SCAI Mainnet with one contract for minting, listing and selling | Solidity, Hardhat, React, wagmi, viem, IPFS |
 | **[ChameleonShell](https://github.com/Krrish41/chameleonshell)** ([try it](https://krrish41.github.io/chameleonshell/lab/)) | SSH honeypot that looks like a Linux server on AWS, for watching attackers. Capstone project by three students. The engine also runs in the browser | Python, AsyncSSH, FastAPI, Pyodide |
-| **[BDS Clinical Vault](https://github.com/Krrish41/bds-vault)** ([open](https://krrish41.github.io/bds-vault/)) | Free revision site for dental students: 2,656 topics in nine subjects | Python, JavaScript |
 | **[IntelliShield](https://github.com/Krrish41/intellishield)** ([watch](https://krrish41.github.io/intellishield/)) | Reverse proxy that slows down clients that behave like bots and blocks floods. University project, not built alone. The public page is a simulation | Rust, Python, Docker |
 | **[PDF outline](https://github.com/Krrish41/PDF_Processing_Solution)** ([open a PDF](https://krrish41.github.io/PDF_Processing_Solution/)) and **[section ranking](https://github.com/Krrish41/adobe_1b)** ([ask a question](https://krrish41.github.io/adobe_1b/)) | Finds the headings of a PDF, and the sections that help with a task. Both work without a network. They began as my entries for the Adobe India Hackathon 2025 and were written anew in December 2026 | Python, pypdfium2, ONNX Runtime, Docker |
-| **[Email subject check](https://github.com/Krrish41/email-subject-generator-with-spam-analysis)** ([try it](https://email-subject-check.vercel.app)) | Shows which words in a subject line look like spam and what to write instead. AI apps can use it as a tool | Python, FastAPI, MCP, IBM Granite |
-| **[Two-Do](https://github.com/Krrish41/two-do)** ([open](https://krrish41.github.io/two-do/)) | Tasks and notes for two people, also without a connection. Only its two users can sign in | React, TypeScript, Supabase |
-| **[Hotel La Villa](https://github.com/Krrish41/Hotel-La-Villa)** ([book](https://krrish41.github.io/Hotel-La-Villa/)) | Booking for a made-up hotel, with a dashboard for its manager. The public page is a demo without a server | React, Express, MySQL |
 
 ## Internships
 
