@@ -23,14 +23,14 @@ A picture opens the project, its name the code.
     <td width="33%" valign="top">
       <a href="https://krrish41.github.io/chameleonshell/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/chameleonshell.jpg"><img src="assets/chameleonshell.webp" width="480" alt="A chameleon made of code turns red when somebody tries to read the password file"></picture></a>
       <b><a href="https://github.com/Krrish41/chameleonshell">ChameleonShell</a></b><br>
-      SSH&nbsp;honeypot,&nbsp;capstone&nbsp;project by three students
+      SSH&nbsp;honeypot&nbsp;that&nbsp;acts&nbsp;like a real server, my capstone project
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://krrish41.github.io/intellishield/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/intellishield.jpg"><img src="assets/intellishield.webp" width="480" alt="Red streams of requests burst on a glass shield in front of a server"></picture></a>
       <b><a href="https://github.com/Krrish41/intellishield">IntelliShield</a></b><br>
-      Slows down bots. Team project, simulated page
+      Slows down bots by how they behave. Simulated page
     </td>
     <td width="33%" valign="top">
       <a href="https://email-subject-check.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/email-subject-check.jpg"><img src="assets/email-subject-check.webp" width="480" alt="The words FREE gift!!! get so heavy that the wire they stand on snaps"></picture></a>
