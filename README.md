@@ -111,9 +111,9 @@ A picture opens the project, its name the code.
       A painting from 1929 whose lines can be pulled
     </td>
     <td width="33%" valign="top">
-      <a href="https://krrish41.github.io/two-do/?demo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/two-do.jpg"><img src="assets/two-do.webp" width="400" alt="A new task shows up in two windows at once, then it is ticked off"></picture></a>
-      <b><a href="https://github.com/Krrish41/two-do">Two-Do</a></b><br>
-      Tasks and notes for two people, with a demo for everybody else
+      <a href="https://krrish41.github.io/twelve-columns/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/twelve-columns.jpg"><img src="assets/twelve-columns.webp" width="400" alt="The wall of a pink room is pulled in, and the furniture moves into new rows"></picture></a>
+      <b><a href="https://github.com/Krrish41/twelve-columns">Twelve Columns</a></b><br>
+      The grid of Bootstrap as a room with furniture
     </td>
   </tr>
 </table>
