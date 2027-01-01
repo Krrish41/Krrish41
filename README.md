@@ -6,6 +6,8 @@ Final-year computer science student (blockchain) at VIT Vellore. I build backend
 
 ## Projects
 
+A picture opens the project, its name the code.
+
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -60,11 +62,61 @@ Final-year computer science student (blockchain) at VIT Vellore. I build backend
   </tr>
 </table>
 
-| More projects | What it is | Built with |
-| :--- | :--- | :--- |
-| **[CampusConnect](https://github.com/Krrish41/CampusConnect)** ([open](https://krrish41.github.io/CampusConnect/)) | Prototype for campus events: book a seat, get a ticket with a QR code, tear off its stub at the door. It has no server, and its events are made up | React, Vite |
-| **[Two-Do](https://github.com/Krrish41/two-do)** ([open](https://krrish41.github.io/two-do/)) | Tasks and notes for two people, also without a connection. Only its two users can sign in | React, TypeScript, Supabase |
-| **[Section ranking](https://github.com/Krrish41/adobe_1b)** ([ask a question](https://krrish41.github.io/adobe_1b/)) | Finds the sections of several PDFs that help with a task, without a network. Like PDF outline, it began as my entry for the Adobe India Hackathon 2025 and was written anew in December 2026 | Python, ONNX Runtime, Docker |
+## More projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/CampusConnect/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/campus-connect.jpg"><img src="assets/campus-connect.webp" width="400" alt="The stub of an orange event ticket is torn off at the door"></picture></a>
+      <b><a href="https://github.com/Krrish41/CampusConnect">CampusConnect</a></b><br>
+      Tickets&nbsp;for&nbsp;campus&nbsp;events, prototype without a server
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/two-do/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/two-do.jpg"><img src="assets/two-do.webp" width="400" alt="Tasks of two people are ticked off one after the other"></picture></a>
+      <b><a href="https://github.com/Krrish41/two-do">Two-Do</a></b><br>
+      Tasks&nbsp;and&nbsp;notes&nbsp;for&nbsp;two. Only its two users can sign in
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/adobe_1b/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/section-ranking.jpg"><img src="assets/section-ranking.webp" width="400" alt="Sheets rise out of a card index, and the five best fly into a list"></picture></a>
+      <b><a href="https://github.com/Krrish41/adobe_1b">Section ranking</a></b><br>
+      Finds&nbsp;the&nbsp;parts&nbsp;of&nbsp;PDFs that help with a task
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/Shiftzen/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shiftzen.jpg"><img src="assets/shiftzen.webp" width="400" alt="A loaded truck drives through the night from Bangalore to Pune"></picture></a>
+      <b><a href="https://github.com/Krrish41/Shiftzen">ShiftZen</a></b><br>
+      Plans a house move and compares quotes, a demo
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/weather-app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/weather.jpg"><img src="assets/weather.webp" width="400" alt="The night over Reykjavik ends in a red sunrise behind a large minus 5 degrees"></picture></a>
+      <b><a href="https://github.com/Krrish41/weather-app">Weather</a></b><br>
+      The sky over any city, with the sun where it stands now
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/Snake-game/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/snake.jpg"><img src="assets/snake.webp" width="400" alt="A glowing snake hunts for fruit on dark tiles that show the score"></picture></a>
+      <b><a href="https://github.com/Krrish41/Snake-game">Snake</a></b><br>
+      The snake is the only lamp in the room
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/Round-Robin-CPU-Scheduling-Simulator/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/round-robin.jpg"><img src="assets/round-robin.webp" width="400" alt="Coloured discs on a turning ring take turns at the processor"></picture></a>
+      <b><a href="https://github.com/Krrish41/Round-Robin-CPU-Scheduling-Simulator">Round Robin</a></b><br>
+      How a processor shares its time, step by step
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/Mondrian-Project/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mondrian.jpg"><img src="assets/mondrian.webp" width="400" alt="Thick red, blue and yellow paint fills a painting by Mondrian, and a line is pulled aside"></picture></a>
+      <b><a href="https://github.com/Krrish41/Mondrian-Project">Mondrian</a></b><br>
+      A painting from 1929 whose lines can be pulled
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/drum-kit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/drum-kit.jpg"><img src="assets/drum-kit.webp" width="400" alt="Coloured powder settles on seven drums and spells the words drum kit"></picture></a>
+      <b><a href="https://github.com/Krrish41/drum-kit">Drum Kit</a></b><br>
+      Seven drums that throw coloured powder
+    </td>
+  </tr>
+</table>
 
 ## Internships
 
@@ -78,7 +130,7 @@ Space Cargo Runner and Provenance Protocol began during the internship at EtherA
 
 ## Also
 
-- Adobe India Hackathon 2025, national finalist in Round 3
+- Adobe India Hackathon 2025, national finalist in Round 3. PDF outline and Section ranking began as my entries and were written anew in December 2026
 - Generative AI Using IBM watsonx, 98 of 100
 - Vice-Chairperson of the Cycling Club at VIT. Glowride, a ride we organized, had more than 300 participants
 - B.Tech Computer Science and Engineering (Blockchain Technology), VIT Vellore, August 2023 to May 2027, CGPA 8.86 of 10
