@@ -72,9 +72,9 @@ A picture opens the project, its name the code.
       Finds&nbsp;the&nbsp;sections&nbsp;of&nbsp;PDFs closest to your question
     </td>
     <td width="33%" valign="top">
-      <a href="https://trial-strike.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/trial-strike.jpg"><img src="assets/trial-strike.webp" width="400" alt="A gold coin falls into a canyon of copper and steel plates"></picture></a>
+      <a href="https://trial-strike.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/trial-strike.jpg"><img src="assets/trial-strike.webp" width="400" alt="A gold coin on green turns over, and its back shows the order: bought 0.002 BTC"></picture></a>
       <b><a href="https://github.com/Krrish41/binance-futures-testnet-trading-bot">Trial Strike</a></b><br>
-      The&nbsp;live&nbsp;order&nbsp;book&nbsp;of Binance's test exchange, in 3D
+      Orders&nbsp;with&nbsp;play&nbsp;money&nbsp;at the live price of Binance's test exchange
     </td>
     <td width="33%" valign="top">
       <a href="https://shiftzen.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shiftzen.jpg"><img src="assets/shiftzen.webp" width="400" alt="A blue car drops into the back of a half-packed truck in Bangalore"></picture></a>
@@ -101,9 +101,9 @@ A picture opens the project, its name the code.
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://krrish41.github.io/drum-kit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/drum-kit.jpg"><img src="assets/drum-kit.webp" width="400" alt="Coloured powder jumps off seven drums that spell the words drum kit"></picture></a>
-      <b><a href="https://github.com/Krrish41/drum-kit">Drum Kit</a></b><br>
-      Seven drums that throw coloured powder
+      <a href="https://problem-wall.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/problem-wall.jpg"><img src="assets/problem-wall.webp" width="400" alt="A green and yellow ring closes, because all five problems of the day are solved"></picture></a>
+      <b><a href="https://github.com/Krrish41/problem-wall">Problem Wall</a></b><br>
+      Five LeetCode problems a day, with hints and explained Java. Unofficial
     </td>
     <td width="33%" valign="top">
       <a href="https://krrish41.github.io/Mondrian-Project/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mondrian.jpg"><img src="assets/mondrian.webp" width="400" alt="A black line of a painting by Mondrian is pulled down, and the red area turns blue"></picture></a>
@@ -111,7 +111,7 @@ A picture opens the project, its name the code.
       A painting from 1929 whose lines can be pulled
     </td>
     <td width="33%" valign="top">
-      <a href="https://krrish41.github.io/twelve-columns/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/twelve-columns.jpg"><img src="assets/twelve-columns.webp" width="400" alt="The wall of a pink room is pulled in, and the furniture moves into new rows"></picture></a>
+      <a href="https://krrish41.github.io/twelve-columns/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/twelve-columns.jpg"><img src="assets/twelve-columns.webp" width="400" alt="The wall of a pink room is pulled in, and the furniture glides to new places"></picture></a>
       <b><a href="https://github.com/Krrish41/twelve-columns">Twelve Columns</a></b><br>
       The grid of Bootstrap as a room with furniture
     </td>
