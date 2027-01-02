@@ -23,7 +23,7 @@ A picture opens the project, its name the code.
     <td width="33%" valign="top">
       <a href="https://krrish41.github.io/chameleonshell/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/chameleonshell.jpg"><img src="assets/chameleonshell.webp" width="480" alt="A chameleon made of code turns red when somebody tries to read the password file"></picture></a>
       <b><a href="https://github.com/Krrish41/chameleonshell">ChameleonShell</a></b><br>
-      SSH&nbsp;honeypot&nbsp;that&nbsp;acts&nbsp;like a real server, my capstone project
+      SSH&nbsp;honeypot&nbsp;that&nbsp;acts&nbsp;like a real server in the cloud
     </td>
   </tr>
   <tr>
@@ -114,6 +114,23 @@ A picture opens the project, its name the code.
       <a href="https://krrish41.github.io/twelve-columns/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/twelve-columns.jpg"><img src="assets/twelve-columns.webp" width="400" alt="The wall of a pink room is pulled in, and the furniture glides to new places"></picture></a>
       <b><a href="https://github.com/Krrish41/twelve-columns">Twelve Columns</a></b><br>
       The grid of Bootstrap as a room with furniture
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/To-Do-List/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/to-do-list.jpg"><img src="assets/to-do-list.webp" width="400" alt="Three tasks are ticked off, and their paper strips crumple up and fly onto a heap"></picture></a>
+      <b><a href="https://github.com/Krrish41/To-Do-List">To-Do List</a></b><br>
+      Finished tasks get crumpled up and thrown on a heap
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/drum-kit/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/drum-kit.jpg"><img src="assets/drum-kit.webp" width="400" alt="Coloured powder jumps off seven drums that spell the words drum kit"></picture></a>
+      <b><a href="https://github.com/Krrish41/drum-kit">Drum Kit</a></b><br>
+      Seven drums that throw coloured powder
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://krrish41.github.io/capstone-project1/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/a-day-in-the-mountains.jpg"><img src="assets/a-day-in-the-mountains.webp" width="400" alt="Evening falls over snowy mountains, and somebody is still working behind the lit window of a cabin"></picture></a>
+      <b><a href="https://github.com/Krrish41/capstone-project1">Capstone Project 1</a></b><br>
+      A day in the mountains that passes while you scroll, only HTML and CSS
     </td>
   </tr>
 </table>
